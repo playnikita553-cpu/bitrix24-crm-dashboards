@@ -1,0 +1,6 @@
+# локальные секреты / артефакты
+.env
+*.local.php
+storage/
+*.log
+.DS_Store
